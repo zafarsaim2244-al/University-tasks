@@ -1,0 +1,3 @@
+﻿  task 10.cpp
+C:\Users\Admin\source\ desktop\Project2\task 10.cpp(16,35): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  Project2.vcxproj -> C:\Users\Admin\source\ desktop\Project2\x64\Debug\Project2.exe

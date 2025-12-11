@@ -1,0 +1,22 @@
+﻿  filehandling1.cpp
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(34,23): error C2059: syntax error: ';'
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(38,7): error C2143: syntax error: missing ';' before '<<'
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(38,2): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(38,7): error C2059: syntax error: '<<'
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(42,2): error C3927: '->': trailing return type is not allowed after a non-function declarator
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(42,7): error C3484: syntax error: expected '->' before the return type
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(42,8): error C3613: missing return type after '->' ('int' assumed)
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(42,2): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(42,2): error C2365: 'fread': redefinition; previous definition was 'function'
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\stdio.h(239,29):
+      see declaration of 'fread'
+  
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(42,8): error C2146: syntax error: missing ';' before identifier 'close'
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(46,2): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(46,2): error C2365: 'system': redefinition; previous definition was 'function'
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\stdlib.h(1211,26):
+      see declaration of 'system'
+  
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(47,2): error C2059: syntax error: 'return'
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(48,1): error C2059: syntax error: '}'
+C:\Users\Admin\source\ desktop\filehandling\filehandling1.cpp(48,1): error C2143: syntax error: missing ';' before '}'

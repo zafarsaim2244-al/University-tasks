@@ -1,0 +1,4 @@
+﻿  task3.cpp
+C:\Users\Admin\source\ desktop\Project6\task3.cpp(101,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\Admin\source\ desktop\Project6\task3.cpp(506,10): warning C4101: 'direction': unreferenced local variable
+  Project6.vcxproj -> C:\Users\Admin\source\ desktop\Project6\x64\Debug\Project6.exe

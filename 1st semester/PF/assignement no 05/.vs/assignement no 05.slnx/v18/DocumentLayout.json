@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|solutionrelative:task5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|solutionrelative:task4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\inventry.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|solutionrelative:inventry.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\transactions.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|solutionrelative:transactions.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task 03.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|solutionrelative:task 03.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\image.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|solutionrelative:image.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task no 02.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|solutionrelative:task no 02.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\students.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|solutionrelative:students.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9E8B0F1B-6BA7-4899-84BA-FC08FFA1E49C}|assignement no 05.vcxproj|solutionrelative:task1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "students.txt",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\students.txt",
+              "RelativeDocumentMoniker": "students.txt",
+              "ToolTip": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\students.txt",
+              "RelativeToolTip": "students.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-09T19:09:39.41Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "task5.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task5.cpp",
+              "RelativeDocumentMoniker": "task5.cpp",
+              "ToolTip": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task5.cpp",
+              "RelativeToolTip": "task5.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-10T08:33:48.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "task4.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task4.cpp",
+              "RelativeDocumentMoniker": "task4.cpp",
+              "ToolTip": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task4.cpp",
+              "RelativeToolTip": "task4.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwC0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-10T08:26:06.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "transactions.txt",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\transactions.txt",
+              "RelativeDocumentMoniker": "transactions.txt",
+              "ToolTip": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\transactions.txt",
+              "RelativeToolTip": "transactions.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-10T08:19:51.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "inventry.txt",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\inventry.txt",
+              "RelativeDocumentMoniker": "inventry.txt",
+              "ToolTip": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\inventry.txt",
+              "RelativeToolTip": "inventry.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-10T08:19:23.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "task 03.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task 03.cpp",
+              "RelativeDocumentMoniker": "task 03.cpp",
+              "ToolTip": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task 03.cpp",
+              "RelativeToolTip": "task 03.cpp",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAIwMkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-09T21:19:08.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "image.txt",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\image.txt",
+              "RelativeDocumentMoniker": "image.txt",
+              "ToolTip": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\image.txt",
+              "RelativeToolTip": "image.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-09T20:54:20.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "task no 02.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task no 02.cpp",
+              "RelativeDocumentMoniker": "task no 02.cpp",
+              "ToolTip": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task no 02.cpp",
+              "RelativeToolTip": "task no 02.cpp",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAwwLYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-09T19:26:47.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "task1.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task1.cpp",
+              "RelativeDocumentMoniker": "task1.cpp",
+              "ToolTip": "C:\\Users\\Admin\\source\\ desktop\\assignement no 05\\task1.cpp",
+              "RelativeToolTip": "task1.cpp",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAiwIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T06:33:05.317Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\ desktop\\Project2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E325D4-0695-4452-A434-AB76A2116188}|Project2.vcxproj|C:\\Users\\Admin\\source\\ desktop\\Project2\\task 12.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B6E325D4-0695-4452-A434-AB76A2116188}|Project2.vcxproj|solutionrelative:task 12.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E325D4-0695-4452-A434-AB76A2116188}|Project2.vcxproj|C:\\Users\\Admin\\source\\ desktop\\Project2\\task11.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B6E325D4-0695-4452-A434-AB76A2116188}|Project2.vcxproj|solutionrelative:task11.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E325D4-0695-4452-A434-AB76A2116188}|Project2.vcxproj|C:\\Users\\Admin\\source\\ desktop\\Project2\\task 10.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B6E325D4-0695-4452-A434-AB76A2116188}|Project2.vcxproj|solutionrelative:task 10.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "task 12.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\ desktop\\Project2\\task 12.cpp",
+              "RelativeDocumentMoniker": "task 12.cpp",
+              "ToolTip": "C:\\Users\\Admin\\source\\ desktop\\Project2\\task 12.cpp",
+              "RelativeToolTip": "task 12.cpp",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-13T19:52:35.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "task11.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\ desktop\\Project2\\task11.cpp",
+              "RelativeDocumentMoniker": "task11.cpp",
+              "ToolTip": "C:\\Users\\Admin\\source\\ desktop\\Project2\\task11.cpp",
+              "RelativeToolTip": "task11.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-13T19:00:11.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "task 10.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\ desktop\\Project2\\task 10.cpp",
+              "RelativeDocumentMoniker": "task 10.cpp",
+              "ToolTip": "C:\\Users\\Admin\\source\\ desktop\\Project2\\task 10.cpp",
+              "RelativeToolTip": "task 10.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-13T18:43:57.045Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

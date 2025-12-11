@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="filehandling.vcxproj" Id="0b4af37a-c863-45c7-9892-9d1abc5c214c" />
+</Solution>

@@ -1,0 +1,3 @@
+12222hello this is a file 
+C++ is file handling12222hello this is a file 
+C++ is file handling
